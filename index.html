@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login System</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <main id="root" class="container">
+      <h2>Simple Login</h2>
+
+      <div class="form-group">
+        <label for="usernameInput"></label>
+        <input type="text" placeholder="Enter username" id="usernameInput" />
+      </div>
+
+      <div class="form-group">
+        <label for="passwordInput"></label>
+        <input
+          type="password"
+          placeholder="Enter password"
+          id="passwordInput"
+        />
+      </div>
+
+      <div class="button-group">
+        <button type="button" onclick="onLogin()" id="loginButton">
+          LOGIN
+        </button>
+        <button type="button" onclick="onLogout()" id="logoutButton">
+          LOG OUT
+        </button>
+      </div>
+
+      <div class="status">
+        <h1 id="admin">LOGIN SEBAGAI ADMIN</h1>
+        <h1 id="basic">LOGIN SEBAGAI USER</h1>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
